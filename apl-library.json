@@ -1,0 +1,20 @@
+{
+  "name": "jedi",
+  "package": "jedi",
+  "version": "1.0.0",
+  "title": "مكتبة jedi — إكمال الكود للغة APL",
+  "description": "إكمال الكود. كلمات عربية للغة APL تلف حزمة jedi.",
+  "entry": "jedi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jedi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jedi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jedi"
+}
